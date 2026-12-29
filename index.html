@@ -3531,7 +3531,7 @@ function bind(){
       };
       // 多源顺序尝试：国内 CDN 优先，其次 GitHub API，最后直链；任一源返回 JSON 即成功
       var manifestSources = [
-        { tag:'CDN', url:'https://fastly.jsdelivr.net/gh/wgfy-5903/Leaf-app@main/releases/leaf-update.json' },
+        { tag:'CDN', url:'https://fastly.jsdelivr.net/gh/wgfy-5903/Leaf-app@mobile-v1.0.12/releases/leaf-update.json' },
         { tag:'API', url:apiBase + '/latest', isLatest:true },
         { tag:'直链', url:'https://github.com/wgfy-5903/Leaf-app/releases/download/mobile-v1.0.11/leaf-update.json' }
       ];
