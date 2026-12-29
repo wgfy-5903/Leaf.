@@ -67,13 +67,13 @@ Leaf.不是来替代它们的。它是你在用完它们之后，仍想坐下来
 
 **路线图**
 
-☐ Markdown 解析引擎完善
+☑ Markdown 解析引擎完善
 
-☐ 本地数据导出功能
+☑ 本地数据导出功能
 
-☐ 移动端适配优化
+☑ 移动端适配优化
 
-☐ 独立域名配置
+☑ 独立域名配置
 
 ---
 
@@ -154,13 +154,13 @@ Leaf. isn’t here to replace them. It’s the place you open when you’ve used
 
 **Roadmap**
 
-☐ Improve Markdown parsing engine
+☑ Improve Markdown parsing engine
 
-☐ Add local data export
+☑ Add local data export
 
-☐ Optimize mobile adaptation
+☑ Optimize mobile adaptation
 
-☐ Configure custom domain
+☑ Configure custom domain
 
 ---
 
